@@ -138,7 +138,16 @@ html[data-theme="dark"] .theme-toggle .icon-sun {
   width: auto;
   display: block;
 }
-
+.logo-badge {
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: var(--surface-tint);
+  border: 1px solid var(--border-subtle);
+  color: var(--accent-color);
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
 /* Navigation */
 .site-nav {
   display: flex;
