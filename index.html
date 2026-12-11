@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shalini Ragunathan | SCST1133 E-Portfolio</title>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("scst1133-theme");
+        if (t === "dark" || t === "light") {
+          document.documentElement.setAttribute("data-theme", t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-content">
+      <div class="title-area">
+        <span class="eyebrow">SCST1133 · Data Engineering E-Portfolio</span>
+        <h1>Shalini Ragunathan</h1>
+        <p class="subtitle">Bachelor of Computer Science (Data Engineering) with Honours · Universiti Teknologi Malaysia</p>
+      </div>
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+        <div class="logo-container">
+          <img src="images/utm-fc-logo.png" alt="UTM Faculty of Computing Logo" class="utm-logo">
+        </div>
+      </div>
+    </div>
+
+    <nav class="site-nav" aria-label="Primary Navigation">
+      <a href="index.html" class="active">1. Profile</a>
+      <a href="journey.html">2. Journey</a>
+      <a href="work.html">3. Selected Work</a>
+      <a href="reflections.html">4. Reflections</a>
+      <a href="summary.html">5. Summary</a>
+      <a href="acknowledgements.html">6. Sources</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card hero-card">
+      <h2>A. Home and Professional Profile</h2>
+      <div class="profile-grid">
+        <img src="images/profile-photo.jpeg" alt="Profile photo of Shalini Ragunathan" class="profile-img">
+        <div class="profile-bio">
+          <p class="lead">First-year Data Engineering student exploring data, cloud, and system design at Universiti Teknologi Malaysia.</p>
+          <p>I enjoy turning structured and unstructured information into reliable, well-organized systems while building strong fundamentals in programming, problem-solving, and collaborative engineering workflows.</p>
+
+          <div class="contact-links">
+            <a href="mailto:YOUR_ID@graduate.utm.my" class="contact-pill">
+              ✉️ YOUR_ID@graduate.utm.my
+            </a>
+            <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE" target="_blank" rel="noopener noreferrer" class="contact-pill">
+              🔗 LinkedIn ↗
+            </a>
+            <a href="https://github.com/bit-runner-coder" target="_blank" rel="noopener noreferrer" class="contact-pill">
+              💻 GitHub ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Education</h3>
+      <div class="edu-cards-grid">
+        <article class="edu-card">
+          <img src="images/edu-uni-logo.png" alt="Universiti Teknologi Malaysia Logo" class="edu-logo">
+          <div class="edu-content">
+            <span class="edu-period">Present - Uni</span>
+            <h4>Universiti Teknologi Malaysia</h4>
+            <p class="edu-sub">Computer Science (Data Engineering)</p>
+          </div>
+        </article>
+
+        <article class="edu-card">
+          <img src="images/edu-matrics-logo.png" alt="Kolej Matrikulasi Selangor Logo" class="edu-logo">
+          <div class="edu-content">
+            <span class="edu-period">2025 - 2026 - Matrics</span>
+            <h4>Kolej Matrikulasi Selangor</h4>
+            <p class="edu-sub">Matriculation · Physical Science</p>
+          </div>
+        </article>
+
+        <article class="edu-card">
+          <img src="images/edu-school-logo.png" alt="SMK Seri Kembangan Logo" class="edu-logo">
+          <div class="edu-content">
+            <span class="edu-period">2020-2024 - Secondary school</span>
+            <h4>SMK Seri Kembangan</h4>
+            <p class="edu-sub">Secondary school · SPM</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Technical &amp; Core Skills</h3>
+
+      <div class="skill-group">
+        <span class="skill-label">Programming &amp; Development</span>
+        <div class="tag-row">
+          <span class="badge badge-primary">Java</span>
+          <span class="badge badge-primary">C++</span>
+          <span class="badge badge-secondary">HTML5</span>
+          <span class="badge badge-secondary">CSS3</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <span class="skill-label">Data &amp; Systems Foundations</span>
+        <div class="tag-row">
+          <span class="badge badge-secondary">Data Engineering Lifecycle</span>
+          <span class="badge badge-secondary">Systems Thinking</span>
+          <span class="badge badge-secondary">Digital Logic (Deeds)</span>
+          <span class="badge badge-secondary">Discrete Structures</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <span class="skill-label">Tools &amp; Collaboration</span>
+        <div class="tag-row">
+          <span class="badge badge-secondary">Git &amp; GitHub</span>
+          <span class="badge badge-secondary">GitHub Pages</span>
+          <span class="badge badge-secondary">Figma</span>
+          <span class="badge badge-secondary">Technical Documentation</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Certificates, Workshops &amp; Academic Recognition</h3>
+      <div class="cert-grid">
+        <article class="cert-card">
+          <span class="badge badge-primary">2026 · Workshop</span>
+          <h4>AWS Community Day AI/ML Edition 2026</h4>
+          <p>AWS User Groups AI/ML Kuala Lumpur · Sunway University</p>
+        </article>
+
+        <article class="cert-card">
+          <span class="badge badge-secondary">2026 · Competition</span>
+          <h4>UM Integral Bee ("Limit Doesn't Exist")</h4>
+          <p>Junior Level Representative · Universiti Malaya</p>
+        </article>
+
+        <article class="cert-card">
+          <span class="badge badge-secondary">2026 · Distinction</span>
+          <h4>National Chemistry Quiz &amp; MeX-Q Challenge</h4>
+          <p>Distinction &amp; Bronze Certificate · Kolej Matrikulasi Selangor</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Explore Portfolio Sections</h3>
+      <div class="mini-grid">
+        <a href="journey.html" class="mini-tile">
+          <strong>2. Learning Journey</strong>
+          <span>Core SCST1133 themes &amp; concepts</span>
+        </a>
+        <a href="work.html" class="mini-tile">
+          <strong>3. Selected Work</strong>
+          <span>Industry talk PDFs &amp; lifecycle video</span>
+        </a>
+        <a href="reflections.html" class="mini-tile">
+          <strong>4. Reflections</strong>
+          <span>CLO alignment &amp; critical analysis</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Shalini Ragunathan · SCST1133 Data Engineering E-Portfolio · UTM</p>
+  </footer>
+</body>
+</html>
