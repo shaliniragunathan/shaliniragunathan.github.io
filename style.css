@@ -265,19 +265,6 @@ html[data-theme="dark"] .theme-toggle .icon-sun {
   border-bottom: none;
 }
 
-.card h2::before {
-  content: "NO. 01";
-  font-family: var(--font-sans);
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  color: var(--accent-contrast);
-  background: var(--accent-color);
-  padding: 3px 9px;
-  border-radius: 6px;
-  flex: none;
-}
-
 .card h2::after,
 .card h3::after {
   content: "";
